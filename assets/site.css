@@ -116,14 +116,14 @@ main {
 
 .profile {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1.18fr);
-  align-items: center;
-  gap: clamp(2.5rem, 8vw, 8rem);
+  grid-template-columns: minmax(0, 1fr) minmax(0, 19rem);
+  align-items: start;
+  gap: clamp(2rem, 5vw, 4rem);
 }
 
 .profile-copy {
   min-inline-size: 0;
-  max-inline-size: 30rem;
+  max-inline-size: 44rem;
 }
 
 .page-title,
@@ -150,7 +150,7 @@ main {
 }
 
 .profile .section-copy {
-  max-inline-size: 32ch;
+  max-inline-size: 60ch;
   padding-block-start: 1.125rem;
   font-size: clamp(1.0625rem, 1.65vw, 1.3rem);
 }
@@ -183,7 +183,7 @@ main {
 
 .portrait {
   inline-size: 100%;
-  max-inline-size: 31rem;
+  max-inline-size: 19rem;
   aspect-ratio: 4 / 5;
   margin: 0;
   overflow: hidden;
@@ -224,6 +224,6 @@ main {
   }
 
   .portrait {
-    max-inline-size: 28rem;
+    max-inline-size: 18rem;
   }
 }
