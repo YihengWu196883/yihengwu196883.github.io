@@ -116,7 +116,7 @@ main {
 
 .profile {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 19rem);
+  grid-template-columns: minmax(0, 1fr) minmax(0, 17rem);
   align-items: start;
   gap: clamp(2rem, 5vw, 4rem);
 }
@@ -183,8 +183,8 @@ main {
 
 .portrait {
   inline-size: 100%;
-  max-inline-size: 19rem;
-  aspect-ratio: 4 / 5;
+  max-inline-size: 17rem;
+  aspect-ratio: 1 / 1;
   margin: 0;
   overflow: hidden;
   background: var(--surface);
@@ -224,6 +224,6 @@ main {
   }
 
   .portrait {
-    max-inline-size: 18rem;
+    max-inline-size: 16rem;
   }
 }
